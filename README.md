@@ -1,15 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=800&color=7AA2F7&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+devtoprod95+%F0%9F%91%8B;Backend+Engineer+%F0%9F%9B%A0%EF%B8%8F;Design+%C2%B7+Build+%C2%B7+Operate+%F0%9F%9A%80;E-commerce+%C2%B7+AdTech+%C2%B7+AI-assisted+Development" alt="typing" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2800&pause=800&color=7AA2F7&center=true&vCenter=true&width=900&height=80&lines=Hi%2C+I'm+devtoprod95+%F0%9F%91%8B;Backend+Engineer+%F0%9F%9B%A0%EF%B8%8F;Design+%C2%B7+Build+%C2%B7+Operate+%F0%9F%9A%80;E-commerce+%C2%B7+AdTech+%F0%9F%9B%92;AI-assisted+Development+%F0%9F%A4%96" alt="typing" />
 
 </div>
 
