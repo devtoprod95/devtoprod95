@@ -22,28 +22,12 @@ devtoprod95
 # 대량 데이터와 외부 연동을 비동기로 안정적으로 처리합니다
 
 ~ $ cat strengths.txt
-🏗  설계부터 단독 구축
-    광고 관리 플랫폼 · 1688 상품 수집 서버 · Rotable
-
-⚡  비동기 · 병렬 처리
-    ReactPHP 비동기 MySQL 병렬 조회
-    카테고리별 수집 프로세스 병렬 실행
-
-📨  메시지 기반 처리
-    Kafka 프로듀서 · 컨슈머 그룹 구성
-    발행 성공 후 커밋으로 DB와 메시지 정합성 유지
-
-🔌  외부 시스템 연동
-    스마트스토어 · 쿠팡 · 11번가 · ESM 상품 전송 · 주문 수집
-    광고 서버 · WMS 연동, 큐 Job으로 분리
-
-🧱  레거시 개선
-    PHP 8.3 업그레이드
-    정적 분석(PHPStan · CS-Fixer · Rector) 도입
-
-🤖  AI 에이전트 개발
-    AI 코딩 에이전트로 Rotable 개발
-    규칙 · 검증 절차를 문서로 정의해 운영
+🏗 단독 구축       광고 관리 플랫폼 · 1688 수집 서버 · Rotable
+⚡ 비동기 · 병렬   ReactPHP Async MySQL · 병렬 수집 프로세스
+📨 메시징          Kafka Producer / Consumer Group
+🔌 외부 연동       오픈마켓 · 광고 서버 · WMS
+🧱 레거시 개선     PHP 8.3 · PHPStan · Rector
+🤖 AI 에이전트     Kiro · Codex · Claude 기반 개발
 ```
 
 <br/>
@@ -83,27 +67,27 @@ devtoprod95
 
 ## 🌱 Owned Services
 
-<a href="https://github.com/devtoprod95/Rotable">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=devtoprod95&repo=Rotable&theme=tokyonight&hide_border=true" alt="Rotable" />
-</a>
-<a href="https://github.com/devtoprod95/rotable-online">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=devtoprod95&repo=rotable-online&theme=tokyonight&hide_border=true" alt="Rotable Online" />
-</a>
+<p align="center">
+  <a href="https://github.com/devtoprod95/Rotable"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devtoprod95&repo=Rotable&theme=tokyonight&hide_border=true" alt="Rotable" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/devtoprod95/rotable-online"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devtoprod95&repo=rotable-online&theme=tokyonight&hide_border=true" alt="Rotable Online" /></a>
+</p>
+
+<p align="center">
+  <a href="https://rotable.kr"><img src="https://img.shields.io/badge/Live-rotable.kr-7048e8?style=flat-square&logo=googlechrome&logoColor=white" alt="Rotable Live" /></a>
+  &nbsp;
+  <a href="https://online.rotable.kr"><img src="https://img.shields.io/badge/Live-online.rotable.kr-f06595?style=flat-square&logo=googlechrome&logoColor=white" alt="Rotable Online Live" /></a>
+</p>
 
 <br/>
 
-<a href="https://rotable.kr"><img src="https://img.shields.io/badge/Live-rotable.kr-7048e8?style=flat-square&logo=googlechrome&logoColor=white" alt="Rotable Live" /></a>
-<a href="https://online.rotable.kr"><img src="https://img.shields.io/badge/Live-online.rotable.kr-f06595?style=flat-square&logo=googlechrome&logoColor=white" alt="Rotable Online Live" /></a>
-
-<br/>
-
-| | |
-|:--|:--|
-| **Backend** | Laravel 13 · Next.js Route Handler · Prisma |
-| **Front** | React 19 · Inertia · Next.js 16 · Tailwind CSS 4 |
-| **DB · Cache** | PostgreSQL (Supabase) · Redis |
-| **Realtime · Queue** | WebSocket (Laravel Reverb) · Horizon · BullMQ · Web Push |
-| **Cloud** | Railway (Docker) · AWS S3 · Firebase Storage |
+<table align="center">
+  <tr><td><b>Backend</b></td><td>Laravel 13 · Next.js Route Handler · Prisma</td></tr>
+  <tr><td><b>Front</b></td><td>React 19 · Inertia · Next.js 16 · Tailwind CSS 4</td></tr>
+  <tr><td><b>DB · Cache</b></td><td>PostgreSQL (Supabase) · Redis</td></tr>
+  <tr><td><b>Realtime · Queue</b></td><td>WebSocket (Laravel Reverb) · Horizon · BullMQ · Web Push</td></tr>
+  <tr><td><b>Cloud</b></td><td>Railway (Docker) · AWS S3 · Firebase Storage</td></tr>
+</table>
 
 </div>
 
@@ -114,6 +98,7 @@ devtoprod95
 ## 📈 GitHub
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=devtoprod95&theme=tokyonight&hide_border=true" alt="streak" />
+&nbsp;&nbsp;
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devtoprod95&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
 
 </div>
